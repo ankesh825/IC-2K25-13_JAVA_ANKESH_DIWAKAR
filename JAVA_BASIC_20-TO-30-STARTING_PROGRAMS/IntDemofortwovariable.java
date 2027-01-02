@@ -1,21 +1,32 @@
 // Program to demonstrate integer addition
-class IntDemo {
-public static void main(String[] args) {
-// Declaring two integer variables
-int a = 10;
-int b = 20;
-// Displaying values
- System.out.println("A = " + a);
- System.out.println("B = " + b);
- // Calculating and displaying sum
- System.out.println("Sum = " + (a + b));
-   }
+/*
+ * Program Name: Integer Addition
+ * Lab Number: ----
+ * Lab Date: -----
+ * Objective: To demonstrate addition of two integer variables.
+ * Author: Ankesh Diwakar
+ * Roll Number: IC-2K25-13
+ * Date of Submission: 02-01-2027
+ */
+
+class IntDemo{
+public static void main(String args[]){
+int a=10;
+int b=20;
+System.out.println("Name: Ankesh Diwakar");
+System.out.println("Roll Number: IC-2K25-13");
+System.out.println("A = "+a);
+System.out.println("B = "+b);
+System.out.println("Sum = "+(a+b));
+}
 }
 
-//output:
-A = 10
-B = 20
-Sum = 30
+// Output:
+// Name: Ankesh Diwakar
+// Roll Number: IC-2K25-13
+// A = 10
+// B = 20
+// Sum = 30
 
 explain note:
 Ye program do integer variables mein 
