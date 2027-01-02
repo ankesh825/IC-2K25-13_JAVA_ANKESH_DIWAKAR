@@ -1,20 +1,21 @@
 // My first Java program
-class Hello{
-public static void main(String []args){
+/*
+ * Program Name: Hello World
+ * Lab Number: Practice Program
+ * Lab Date: 02-01-2027
+ * Objective: To print Hello World on the screen.
+ * Author: Ankesh Diwakar
+ * Roll Number: IC-2K25-13
+ * Date of Submission: 02-01-2027
+ */
 
-// Printing a simple message on the screen
-System.out.println("HELLO, WORLD");
-
+class HelloWorld{
+public static void main(String args[]){
+System.out.println("Name: Ankesh Diwakar");
+System.out.println("Roll Number: IC-2K25-13");
+System.out.println("Hello World!");
 }
 }
-
-// To compile the program:
-// javac Hello.java
-
-// To run the program:
-// java Hello
-
-// Output: HELLO, WORLD
 
 simple explanation:
 - javac = Java Compiler (program ko compile karta hai).
